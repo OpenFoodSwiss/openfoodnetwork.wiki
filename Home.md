@@ -6,8 +6,8 @@ https://github.com/openfoodfoundation/openfoodnetwork/wiki
   * https://community.openfoodnetwork.org/t/everything-you-need-to-know-about-the-open-food-network-community/8
 ## Rejoindre le slack, pour les membres organisateurs, les comités (je pense?)
 https://openfoodnetwork.org/slack-invite
-* Avec le lien vers le Swiss canal global: [https://openfoodnetwork.slack.com/archives/C1XCLL08Z](#switzerland)
-* Et le lien vers le Swiss canal technique: [https://openfoodnetwork.slack.com/archives/C012FLGQ64X](#swiss-digital-techpart)
+* Avec le lien vers le Swiss canal global: [#switzerland](https://openfoodnetwork.slack.com/archives/C1XCLL08Z)
+* Et le lien vers le Swiss canal technique: [#swiss-digital-techpart](https://openfoodnetwork.slack.com/archives/C012FLGQ64X)
 
 # Les autres réseaux
 ## La faîtière 
