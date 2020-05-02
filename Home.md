@@ -15,8 +15,10 @@ https://openfoodnetwork.org/slack-invite
 * https://apropos.openfoodfrance.org/
 
 # Notre réseau, nos outils
-## On a aussi un Google drive de 30GB offert par http://CloudReady.ch et par Google via l'organisation www.Techsoup.org
-* 
+## On a aussi un Google drive de 30GB 
+Offert par http://CloudReady.ch et par Google via l'organisation www.Techsoup.org
+* https://drive.google.com/drive/u/1/folders/0AHFjnqL7GTEDUk9PVA
 ## OpenFoodSwiss.ch
 * http://OpenFoodSwiss.ch
-## 
+## OpenFoodNetwork.ch
+Cf. dans le slack, https://openfoodnetwork.slack.com/archives/C1XCLL08Z/p1588348632016500
