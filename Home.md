@@ -2,7 +2,8 @@
 ## The master Wiki de référence (sur l'original)
 https://github.com/openfoodfoundation/openfoodnetwork/wiki
 ## Le forum communautaire (public, avec les utilisateurs "branchés")
-http://community.openfoodnetwork.org/
+* http://community.openfoodnetwork.org/
+  * https://community.openfoodnetwork.org/t/everything-you-need-to-know-about-the-open-food-network-community/8
 ## Rejoindre le slack, pour les membres organisateurs, les comités (je pense?)
 https://openfoodnetwork.org/slack-invite
 * Avec le lien vers le Swiss canal global: [https://openfoodnetwork.slack.com/archives/C1XCLL08Z](#switzerland)
