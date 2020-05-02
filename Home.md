@@ -14,6 +14,8 @@ https://openfoodnetwork.org/slack-invite
 * https://www.openfoodnetwork.org/
 ## France
 * https://apropos.openfoodfrance.org/
+## Belgique
+* https://openfoodnetwork.be/
 
 # Notre réseau, nos outils
 ## On a aussi un Google drive de 30GB 
