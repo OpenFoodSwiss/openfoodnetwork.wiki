@@ -27,7 +27,11 @@ Offert par http://CloudReady.ch et par Google via l'organisation www.Techsoup.or
 Cf. dans le slack, https://openfoodnetwork.slack.com/archives/C1XCLL08Z/p1588348632016500
 * Pascal Kotté, a fait un ping via Linkedin car pas trouvé de page web ou contact cette entreprise (passé par Zefix)
 
-
+# La plateforme elle-même
+## Multilangue
+OK inclus dans la solution
+* https://community.openfoodnetwork.org/t/multilingual-instances/660
+* https://www.transifex.com/open-food-foundation/open-food-network/
 
 # Pour référence
 * OpenOlitor? https://community.openfoodnetwork.org/t/ofn-and-openolitor/1454
